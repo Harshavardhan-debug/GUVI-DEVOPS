@@ -1,6 +1,6 @@
 # GUVI-DEVOPS
 #PROJECT 1 IS AWS 3 TIER ARCHITECTURE 
-AWS 3-tier application project, these are all the AWS services and resources involved, including the optional Auto Scaling implementation.
+AWS 3-tier application project, these are all the AWS services and resources involved.
 AWS services used in the project
 Amazon VPC	Create isolated network infrastructure
 Amazon EC2	Host Web Tier and Application Tier servers
